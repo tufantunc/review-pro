@@ -53,7 +53,7 @@ jobs:
         run: npm sbom --sbom-format cyclonedx --package-lock-only --omit=dev > sbom-ci.cdx.json
 
       - name: Scan the SBOM (report only)
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           # Pinned, not inherited. The action bundles a default grype version and bumping
           # the action changes the scanner: v7.4.0 carried grype v0.110.0 and v7.4.2

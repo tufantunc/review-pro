@@ -53,7 +53,7 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.5.2",
+    "@inquirer/prompts": "^9.0.0",
     "commander": "^15.0.0"
   },
   "devDependencies": {
